@@ -1,0 +1,137 @@
+[
+  {
+    "name": "London",
+    "country": "United Kingdom",
+    "lat": 51.5074,
+    "lon": -0.1278,
+    "daily_hotel": 180,
+    "daily_meals": 65,
+    "daily_activities": 45
+  },
+  {
+    "name": "Paris",
+    "country": "France",
+    "lat": 48.8566,
+    "lon": 2.3522,
+    "daily_hotel": 170,
+    "daily_meals": 60,
+    "daily_activities": 50
+  },
+  {
+    "name": "Tokyo",
+    "country": "Japan",
+    "lat": 35.6762,
+    "lon": 139.6503,
+    "daily_hotel": 150,
+    "daily_meals": 50,
+    "daily_activities": 40
+  },
+  {
+    "name": "New York",
+    "country": "United States",
+    "lat": 40.7128,
+    "lon": -74.006,
+    "daily_hotel": 250,
+    "daily_meals": 75,
+    "daily_activities": 60
+  },
+  {
+    "name": "Dubai",
+    "country": "UAE",
+    "lat": 25.2048,
+    "lon": 55.2708,
+    "daily_hotel": 200,
+    "daily_meals": 55,
+    "daily_activities": 70
+  },
+  {
+    "name": "Singapore",
+    "country": "Singapore",
+    "lat": 1.3521,
+    "lon": 103.8198,
+    "daily_hotel": 190,
+    "daily_meals": 45,
+    "daily_activities": 55
+  },
+  {
+    "name": "Sydney",
+    "country": "Australia",
+    "lat": -33.8688,
+    "lon": 151.2093,
+    "daily_hotel": 175,
+    "daily_meals": 60,
+    "daily_activities": 50
+  },
+  {
+    "name": "Mumbai",
+    "country": "India",
+    "lat": 19.076,
+    "lon": 72.8777,
+    "daily_hotel": 80,
+    "daily_meals": 25,
+    "daily_activities": 20
+  },
+  {
+    "name": "Berlin",
+    "country": "Germany",
+    "lat": 52.52,
+    "lon": 13.405,
+    "daily_hotel": 120,
+    "daily_meals": 45,
+    "daily_activities": 35
+  },
+  {
+    "name": "Rome",
+    "country": "Italy",
+    "lat": 41.9028,
+    "lon": 12.4964,
+    "daily_hotel": 140,
+    "daily_meals": 50,
+    "daily_activities": 40
+  },
+  {
+    "name": "Bangkok",
+    "country": "Thailand",
+    "lat": 13.7563,
+    "lon": 100.5018,
+    "daily_hotel": 60,
+    "daily_meals": 20,
+    "daily_activities": 25
+  },
+  {
+    "name": "São Paulo",
+    "country": "Brazil",
+    "lat": -23.5505,
+    "lon": -46.6333,
+    "daily_hotel": 95,
+    "daily_meals": 35,
+    "daily_activities": 30
+  },
+  {
+    "name": "Toronto",
+    "country": "Canada",
+    "lat": 43.6532,
+    "lon": -79.3832,
+    "daily_hotel": 160,
+    "daily_meals": 55,
+    "daily_activities": 45
+  },
+  {
+    "name": "Cairo",
+    "country": "Egypt",
+    "lat": 30.0444,
+    "lon": 31.2357,
+    "daily_hotel": 70,
+    "daily_meals": 20,
+    "daily_activities": 15
+  },
+  {
+    "name": "Cape Town",
+    "country": "South Africa",
+    "lat": -33.9249,
+    "lon": 18.4241,
+    "daily_hotel": 100,
+    "daily_meals": 30,
+    "daily_activities": 35
+  }
+]
